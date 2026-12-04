@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+@theme {
+  --color-space: #05060a;
+  --color-navy: #0b1020;
+  --color-navy-2: #101736;
+  --color-gold: #d4af37;
+  --color-gold-soft: #e8c96a;
+  --color-blue: #3478f6;
+  --color-blue-soft: #6ea8ff;
+  --color-ice: #f5f7ff;
+  --color-muted: #9299ab;
+
+  --font-display: var(--font-sora), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
+
+  --animate-float-slow: floatY 7s ease-in-out infinite;
+  --animate-spin-slow: spin 24s linear infinite;
+  --animate-pulse-glow: pulseGlow 3.2s ease-in-out infinite;
+  --animate-shimmer: shimmer 2.8s linear infinite;
+  --animate-marquee: marquee 28s linear infinite;
+  --animate-blink: blink 1s step-end infinite;
+}
+
+@keyframes floatY {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 0 18px rgba(212, 175, 55, 0.25), 0 0 42px rgba(52, 120, 246, 0.18); }
+  50% { box-shadow: 0 0 30px rgba(212, 175, 55, 0.45), 0 0 70px rgba(52, 120, 246, 0.35); }
+}
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+@keyframes orbitFloat {
+  0%, 100% { transform: translateY(0) rotate(var(--tilt, 0deg)); }
+  50% { transform: translateY(-10px) rotate(var(--tilt, 0deg)); }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+html.lenis, html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+body {
+  background: #05060a;
+  color: #f5f7ff;
+  font-family: var(--font-body);
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(212, 175, 55, 0.85);
+  color: #05060a;
+}
+
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: #07080d; }
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #d4af37, #3478f6);
+  border-radius: 8px;
+  border: 2px solid #07080d;
+}
+
+/* Glass panel */
+.glass {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0.02));
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.gold-text {
+  background: linear-gradient(100deg, #f6e27a 0%, #d4af37 40%, #b8912a 60%, #f6e27a 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer 5s linear infinite;
+}
+
+.blue-glow {
+  box-shadow: 0 0 24px rgba(52, 120, 246, 0.35), 0 0 64px rgba(52, 120, 246, 0.12);
+}
+
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(52, 120, 246, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(52, 120, 246, 0.06) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 90% 70% at 50% 30%, black 30%, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse 90% 70% at 50% 30%, black 30%, transparent 75%);
+}
+
+/* Social orbit buttons: each keeps its own tilt while floating */
+.orbit-btn {
+  animation: orbitFloat 6s ease-in-out infinite;
+  animation-delay: var(--delay, 0s);
+  will-change: transform;
+}
+.orbit-btn:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .orbit-btn { animation: none; }
+}
