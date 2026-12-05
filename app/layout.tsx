@@ -58,7 +58,7 @@ export const metadata: Metadata = {
       "Fresher web developer from Karachi building modern, responsive websites.",
     images: ["/photo.jpg"],
   },
-  icons: { icon: "/logo-gd.png" },
+  icons: { icon: "/logo-gd-square.png" },
 };
 
 export const viewport: Viewport = {
