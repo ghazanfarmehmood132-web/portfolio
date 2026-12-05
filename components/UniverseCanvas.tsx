@@ -104,7 +104,7 @@ function Scene({
       <pointLight position={[6, 4, 4]} intensity={20} color="#3478f6" distance={30} />
       <Stars radius={60} depth={35} count={2200} factor={3} saturation={0} fade speed={0.6} />
       <group ref={rigRef}>
-        {/* the sun — DevDaily core */}
+        {/* the sun — Ghazanfar Dev core */}
         <mesh>
           <sphereGeometry args={[0.85, 48, 48]} />
           <meshBasicMaterial color="#e8c96a" />

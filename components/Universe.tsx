@@ -95,7 +95,7 @@ export default function Universe() {
                   </AnimatePresence>
                 </div>
                 <p className="pointer-events-none absolute bottom-4 left-1/2 -translate-x-1/2 font-mono text-[10px] tracking-[0.3em] text-muted/70">
-                  DEVDAILY CORE · DRAG-FREE ORBIT
+                  GHAZANFAR DEV CORE · DRAG-FREE ORBIT
                 </p>
               </div>
             ) : (
@@ -103,7 +103,7 @@ export default function Universe() {
               <div className="relative flex h-[420px] items-center justify-center overflow-hidden sm:h-[480px]">
                 <div aria-hidden className="absolute h-28 w-28 rounded-full bg-gold shadow-[0_0_60px_rgba(212,175,55,0.5)]" />
                 <div aria-hidden className="absolute h-28 w-28 rounded-full border border-gold/30" />
-                <span className="absolute z-10 font-display text-sm font-extrabold text-space">DD</span>
+                <img src="/logo-gd.png" alt="Ghazanfar Dev logo" className="absolute z-10 h-28 w-28 rounded-full object-cover" />
                 {PLANETS.map((p, i) => {
                   const angle = p.angle;
                   const rx = 42 + i * 4;

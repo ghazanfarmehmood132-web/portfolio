@@ -44,7 +44,7 @@ export default function Loader({ onDone }: { onDone: () => void }) {
           exit={{ opacity: 0, scale: 1.04 }}
           transition={{ duration: 0.6, ease: "easeInOut" }}
           role="status"
-          aria-label="Loading DevDaily portfolio"
+          aria-label="Loading Ghazanfar Dev portfolio"
         >
           <div className="grid-bg absolute inset-0 opacity-60" aria-hidden />
           <motion.div
@@ -53,26 +53,13 @@ export default function Loader({ onDone }: { onDone: () => void }) {
             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
             className="relative"
           >
-            <div className="animate-pulse-glow flex h-24 w-24 items-center justify-center rounded-3xl border border-gold/60 bg-navy/80">
-              <span className="font-display text-4xl font-extrabold text-gold">DD</span>
-            </div>
-            <span className="absolute -bottom-2 -right-3 rounded-md border border-blue/50 bg-navy px-1.5 py-0.5 font-mono text-[11px] text-blue-soft">
-              &lt;/&gt;
-            </span>
+            <img src="/logo-ghazanfar-dev.png" alt="Ghazanfar Dev logo" className="h-44 w-44 object-contain" />
           </motion.div>
-          <motion.p
-            initial={{ opacity: 0, y: 10 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.25, duration: 0.5 }}
-            className="mt-8 font-display text-sm font-bold tracking-[0.45em] text-ice"
-          >
-            DEV<span className="text-gold">DAILY</span>
-          </motion.p>
-          <motion.p
+                    <motion.p
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.4 }}
-            className="mt-2 font-mono text-[11px] tracking-widest text-muted"
+            className="mt-6 font-mono text-[11px] tracking-widest text-muted"
           >
             INITIALIZING UNIVERSE…
           </motion.p>

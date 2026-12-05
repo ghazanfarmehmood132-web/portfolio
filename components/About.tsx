@@ -36,7 +36,7 @@ export default function About() {
           eyebrow="About Planet"
           title={
             <>
-              THE DEVELOPER <span className="gold-text">BEHIND DEVDaily</span>
+              THE DEVELOPER <span className="gold-text">BEHIND GHAZANFAR DEV</span>
             </>
           }
           sub="A fresher from Karachi who fell in love with building for the web — and is now looking for the team where he can grow."
@@ -110,7 +110,7 @@ export default function About() {
                     “Learn. Build. Create. Every Day.”
                   </p>
                   <p className="mt-2 font-mono text-[11px] tracking-wider text-muted">
-                    — THE DEVDAILY PROMISE
+                    — THE GHAZANFAR DEV PROMISE
                   </p>
                 </div>
               </div>

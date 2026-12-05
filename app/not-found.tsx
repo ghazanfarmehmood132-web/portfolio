@@ -8,7 +8,7 @@ export default function NotFound() {
         This planet <span className="gold-text">doesn&apos;t exist.</span>
       </h1>
       <p className="mt-4 max-w-md text-muted">
-        The page you&apos;re looking for drifted out of the DevDaily universe. Let&apos;s get you
+        The page you&apos;re looking for drifted out of the Ghazanfar Dev universe. Let&apos;s get you
         back to solid ground.
       </p>
       <Link

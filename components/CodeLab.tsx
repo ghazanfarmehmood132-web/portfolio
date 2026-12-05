@@ -6,7 +6,7 @@ import { Reveal, SectionHeading } from "@/components/effects";
 
 const SAMPLE = {
   html: `<div class="card">
-  <span class="badge">DevDaily</span>
+  <span class="badge">Ghazanfar Dev</span>
   <h1>Hello, Universe!</h1>
   <p>Change this text, press Run, and watch it update live.</p>
   <button id="btn">Click me</button>

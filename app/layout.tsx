@@ -26,12 +26,12 @@ const jetbrains = JetBrains_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://ghazanfarmehmood.vercel.app"),
-  title: "Ghazanfar Mehmood — DevDaily | Junior Full-Stack Web Developer",
+  title: "Ghazanfar Mehmood — Ghazanfar Dev | Junior Full-Stack Web Developer",
   description:
     "Ghazanfar Mehmood — Fresher web developer from Karachi, Pakistan. I build modern, responsive websites with HTML, CSS, Bootstrap, PHP, Laravel, MySQL and WordPress. Explore my universe: TASHA Kitchen e-commerce, skills, journey and contact.",
   keywords: [
     "Ghazanfar Mehmood",
-    "DevDaily",
+    "Ghazanfar Dev",
     "Web Developer Karachi",
     "PHP Developer",
     "Laravel Developer",
@@ -45,20 +45,20 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_PK",
     url: "https://ghazanfarmehmood.vercel.app",
-    siteName: "DevDaily — Ghazanfar Mehmood",
-    title: "Ghazanfar Mehmood — DevDaily | Junior Full-Stack Web Developer",
+    siteName: "Ghazanfar Dev — Ghazanfar Mehmood",
+    title: "Ghazanfar Mehmood — Ghazanfar Dev | Junior Full-Stack Web Developer",
     description:
       "Fresher web developer from Karachi building modern, responsive websites with HTML, CSS, Bootstrap, PHP, Laravel, MySQL and WordPress.",
     images: [{ url: "/photo.jpg", width: 1254, height: 1254, alt: "Ghazanfar Mehmood — Web Developer" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ghazanfar Mehmood — DevDaily | Junior Full-Stack Web Developer",
+    title: "Ghazanfar Mehmood — Ghazanfar Dev | Junior Full-Stack Web Developer",
     description:
       "Fresher web developer from Karachi building modern, responsive websites.",
     images: ["/photo.jpg"],
   },
-  icons: { icon: "/favicon.svg" },
+  icons: { icon: "/logo-gd.png" },
 };
 
 export const viewport: Viewport = {

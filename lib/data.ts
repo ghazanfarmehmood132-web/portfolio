@@ -1,6 +1,6 @@
 export const OWNER = {
   name: "Ghazanfar Mehmood",
-  brand: "DevDaily",
+  brand: "Ghazanfar Dev",
   title: "Junior Full-Stack Web Developer",
   level: "Fresher",
   location: "Karachi, Pakistan",

@@ -20,7 +20,7 @@ const HELP = [
 ] as const;
 
 const BANNER = [
-  "DevDaily Terminal — v1.0",
+  "Ghazanfar Dev Terminal — v1.0",
   "Type 'help' to see what I can do.",
   "",
 ];
@@ -159,7 +159,7 @@ export default function Terminal() {
               <span className="h-3 w-3 rounded-full bg-[#28c840]" />
               <span className="ml-3 flex items-center gap-2 font-mono text-xs text-muted">
                 <TerminalSquare className="h-4 w-4 text-gold" />
-                ghazanfar@devdaily — zsh
+                ghazanfar@ghazanfardev — zsh
               </span>
             </div>
 

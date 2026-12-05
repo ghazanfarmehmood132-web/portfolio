@@ -54,7 +54,7 @@ export default function Navbar() {
       <div className="mx-auto max-w-7xl px-3 sm:px-6">
         <nav
           className={`mt-3 flex items-center justify-between gap-3 rounded-2xl px-3 py-2 transition-all sm:px-4 ${
-            scrolled ? "glass shadow-2xl shadow-black/50" : "border border-transparent bg-transparent"
+            (scrolled || open) ? "glass shadow-2xl shadow-black/50" : "border border-transparent bg-transparent"
           }`}
           aria-label="Main navigation"
         >
@@ -62,14 +62,12 @@ export default function Navbar() {
             type="button"
             onClick={() => go("home")}
             className="flex items-center gap-2.5"
-            aria-label="DevDaily — back to top"
+            aria-label="Ghazanfar Dev — back to top"
           >
-            <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-gold/60 bg-navy font-display text-base font-extrabold text-gold">
-              DD
-            </span>
+            <img src="/logo-gd.png" alt="Ghazanfar Dev logo" className="h-10 w-10 rounded-xl border border-gold/60 object-cover" />
             <span className="text-left leading-none">
-              <span className="block font-display text-sm font-bold tracking-[0.25em] text-ice">
-                DEV<span className="text-gold">DAILY</span>
+              <span className="block font-display text-sm font-bold tracking-[0.18em] text-ice">
+                GHAZANFAR<span className="text-gold">DEV</span>
               </span>
               <span className="mt-1 block font-mono text-[10px] tracking-wider text-muted">
                 {OWNER.name}
@@ -129,7 +127,7 @@ export default function Navbar() {
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, y: -8 }}
               transition={{ duration: 0.2 }}
-              className="glass mt-2 rounded-2xl bg-navy/95 p-2 lg:hidden"
+              className="glass mt-2 rounded-2xl bg-navy/70 p-2 backdrop-blur-2xl lg:hidden"
             >
               <ul>
                 {NAV_ITEMS.map((item) => (

@@ -17,13 +17,13 @@ import Footer from "@/components/Footer";
 import SocialOrbit from "@/components/SocialOrbit";
 import { CustomCursor } from "@/components/effects";
 
-const EASTER_EGG = "devdaily";
+const EASTER_EGG = "ghazanfardev";
 
 export default function Home() {
   const [ready, setReady] = useState(false);
   const [egg, setEgg] = useState(false);
 
-  // Hidden easter egg: type "devdaily" anywhere on the page.
+  // Hidden easter egg: type "ghazanfardev" anywhere on the page.
   useEffect(() => {
     let buffer = "";
     const onKey = (e: KeyboardEvent) => {
