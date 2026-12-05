@@ -64,7 +64,9 @@ export default function Navbar() {
             className="flex items-center gap-2.5"
             aria-label="Ghazanfar Dev — back to top"
           >
-            <img src="/logo-gd.png" alt="Ghazanfar Dev logo" className="h-11 w-11 object-contain" />
+            <span className="flex h-10 w-10 items-center justify-center overflow-hidden rounded-xl border border-gold/60 bg-navy">
+              <img src="/logo-gd.png" alt="Ghazanfar Dev logo" className="h-10 w-10 object-cover" />
+            </span>
             <span className="text-left leading-none">
               <span className="block font-display text-sm font-bold tracking-[0.18em] text-ice">
                 GHAZANFAR<span className="text-gold">DEV</span>
