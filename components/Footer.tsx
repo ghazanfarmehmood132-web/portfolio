@@ -25,8 +25,11 @@ export default function Footer() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <div className="flex flex-col items-center gap-8 text-center md:flex-row md:justify-between md:text-left">
           <div>
-            <p className="font-display text-lg font-extrabold tracking-[0.25em] text-ice">
-              DEV<span className="text-gold">DAILY</span>
+            <p className="flex items-center gap-2.5 font-display text-lg font-extrabold tracking-[0.18em] text-ice">
+              <span className="flex h-10 w-10 items-center justify-center overflow-hidden rounded-xl border border-gold/60 bg-navy">
+                <img src="/logo-gd.png" alt="Ghazanfar Dev logo" className="h-10 w-10 object-cover" />
+              </span>
+              GHAZANFAR<span className="text-gold">DEV</span>
             </p>
             <p className="mt-2 max-w-sm text-sm leading-relaxed text-muted">
               {OWNER.name} — {OWNER.title} from {OWNER.location}. Learn. Build. Create. Every Day.
