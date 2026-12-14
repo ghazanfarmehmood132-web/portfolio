@@ -17,7 +17,7 @@ export const OWNER = {
 
 export const LINKS = {
   linkedin: "https://www.linkedin.com/in/ghazanfar-mehmood-5a7698242/",
-  instagram: "https://www.instagram.com/devdaily26/",
+  instagram: "https://www.instagram.com/ghazanfardev26/",
   facebook: "https://www.facebook.com/61596532861656",
   youtube: "https://www.youtube.com/@DevDaily-m9",
   github: "https://github.com/ghazanfarmehmood132-web",
