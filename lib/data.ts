@@ -82,6 +82,26 @@ export const PROJECTS = [
     live: null as string | null, // no deployed TASHA demo link supplied — never invent one
     featured: true,
   },
+  {
+    slug: "password-strength-checker",
+    title: "Password Strength Checker",
+    subtitle: "Frontend Tool — Real-time Password Checker",
+    description:
+      "A real-time password strength checker I built for my SKA Community internship task — type a password and instantly see if it is Weak, Medium, Strong, or Very Strong, with a requirements checklist and suggestions to make it stronger.",
+    tech: ["HTML5", "CSS3", "JavaScript"],
+    features: [
+      "Real-time Weak / Medium / Strong / Very Strong result",
+      "Visual strength bar",
+      "Requirements checklist",
+      "Suggestions to improve the password",
+      "Show / Hide password button",
+    ],
+    image: "/password-checker.jpg",
+    imageAlt: "Password Strength Checker screenshot",
+    github: "https://github.com/ghazanfarmehmood132-web/password-strength-checker",
+    live: "https://password-strength-checker-tan.vercel.app" as string | null,
+    featured: false,
+  },
 ];
 
 export const JOURNEY = [
