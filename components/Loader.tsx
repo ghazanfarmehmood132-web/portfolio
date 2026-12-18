@@ -46,7 +46,7 @@ export default function Loader({ onDone }: { onDone: () => void }) {
           role="status"
           aria-label="Loading Ghazanfar Dev portfolio"
         >
-          <div className="absolute inset-0 bg-cover bg-center opacity-20" style={{ backgroundImage: "url(/photo.jpg)" }} aria-hidden />
+          <div className="absolute inset-0 bg-cover bg-center opacity-[0.14]" style={{ backgroundImage: "url(/photo.jpg)" }} aria-hidden />
           <div className="grid-bg absolute inset-0 opacity-60" aria-hidden />
           <motion.div
             initial={{ opacity: 0, scale: 0.85 }}
@@ -54,7 +54,7 @@ export default function Loader({ onDone }: { onDone: () => void }) {
             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
             className="relative"
           >
-            <img src="/photo.jpg" alt="Ghazanfar Mehmood" className="h-44 w-44 rounded-3xl border-2 border-gold object-cover" />
+            <img src="/logo-gd-square.png" alt="Ghazanfar Dev logo" className="h-44 w-44 object-contain" />
           </motion.div>
                     <motion.p
             initial={{ opacity: 0 }}
