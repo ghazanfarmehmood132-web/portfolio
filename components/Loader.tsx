@@ -46,6 +46,7 @@ export default function Loader({ onDone }: { onDone: () => void }) {
           role="status"
           aria-label="Loading Ghazanfar Dev portfolio"
         >
+          <div className="absolute inset-0 bg-cover bg-center opacity-[0.14]" style={{ backgroundImage: "url(/bg-photo.jpg)" }} aria-hidden />
           <div className="grid-bg absolute inset-0 opacity-60" aria-hidden />
           <motion.div
             initial={{ opacity: 0, scale: 0.85 }}
