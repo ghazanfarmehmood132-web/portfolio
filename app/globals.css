@@ -65,16 +65,6 @@ body {
   overflow-x: hidden;
 }
 
-/* My photo as the site background */
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  background: url("/photo.jpg") center / cover no-repeat;
-  opacity: 0.14;
-  z-index: -1;
-  pointer-events: none;
-}
 
 ::selection {
   background: rgba(212, 175, 55, 0.85);
