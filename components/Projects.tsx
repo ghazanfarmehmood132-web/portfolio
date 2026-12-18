@@ -36,7 +36,6 @@ function TiltCard({ children }: { children: React.ReactNode }) {
 }
 
 export default function Projects() {
-  const project = PROJECTS[0];
 
   return (
     <section id="projects" className="relative scroll-mt-24 py-24 sm:py-32" aria-label="Projects">
@@ -49,10 +48,11 @@ export default function Projects() {
               WORK I ACTUALLY <span className="gold-text">BUILT</span>
             </>
           }
-          sub="No mockups, no borrowed screenshots. This is my real project — designed and coded by me, end to end."
+          sub="No mockups, no borrowed screenshots. These are my real projects — designed and coded by me, end to end."
         />
 
-        <Reveal delay={0.1} className="mt-14">
+        {PROJECTS.map((project, i) => (
+        <Reveal key={project.slug} delay={0.1} className={i === 0 ? "mt-14" : "mt-10"}>
           <TiltCard>
             <article className="glass overflow-hidden rounded-[2rem]">
               <div className="grid lg:grid-cols-2">
@@ -66,7 +66,7 @@ export default function Projects() {
                   />
                   <span className="absolute left-4 top-4 flex items-center gap-2 rounded-full border border-gold/50 bg-space/80 px-3 py-1.5 font-mono text-[11px] tracking-wider text-gold-soft backdrop-blur">
                     <ShoppingCart className="h-3.5 w-3.5" />
-                    FEATURED PROJECT
+                    {project.featured ? "FEATURED PROJECT" : "PROJECT"}
                   </span>
                 </div>
 
@@ -125,6 +125,7 @@ export default function Projects() {
             </article>
           </TiltCard>
         </Reveal>
+        ))}
 
         <Reveal delay={0.15}>
           <div className="mx-auto mt-10 max-w-2xl rounded-3xl border border-dashed border-white/15 p-6 text-center">
