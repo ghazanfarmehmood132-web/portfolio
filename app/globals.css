@@ -71,7 +71,7 @@ body::before {
   position: fixed;
   inset: 0;
   background: url("/bg-photo.jpg") center / cover no-repeat;
-  opacity: 0.14;
+  opacity: 0.35;
   z-index: -1;
   pointer-events: none;
 }
