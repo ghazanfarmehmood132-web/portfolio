@@ -80,7 +80,7 @@ export const PROJECTS = [
     imageAlt: "TASHA Kitchen homepage screenshot",
     imageRatio: "1400 / 840",
     github: "https://github.com/ghazanfarmehmood132-web/TASHA-KITCHAN",
-    live: "https://ghazanfarmehmood132-web.github.io/TASHA-KITCHAN/" as string | null,
+    live: "https://tasha-kitchen.vercel.app/" as string | null,
     featured: true,
   },
   {
