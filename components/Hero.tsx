@@ -51,18 +51,22 @@ export default function Hero({ ready }: { ready: boolean }) {
       className="relative overflow-hidden pb-20 pt-32 sm:pt-36 lg:pb-28 lg:pt-40"
       aria-label="Introduction"
     >
-      {/* backdrop: user photo, clear but dark enough so text stays readable; static, no movement */}
-      <div aria-hidden className="absolute inset-0 overflow-hidden">
-        <Image
-          src="/hero-bg.jpg"
-          alt=""
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover object-[center_20%] opacity-60"
-        />
-        <div className="absolute inset-0 bg-navy/20" />
-        <div className="absolute inset-0 bg-gradient-to-b from-space/40 via-space/55 to-space" />
+      {/* backdrop: user photo, clear but dark enough so text stays readable.
+          Fixed layer clipped to the hero, so the image stays in place and
+          does not move up while scrolling. */}
+      <div aria-hidden className="absolute inset-0 [clip-path:inset(0)]">
+        <div className="fixed inset-0">
+          <Image
+            src="/hero-bg.jpg"
+            alt=""
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover object-[center_20%] opacity-60"
+          />
+          <div className="absolute inset-0 bg-navy/20" />
+          <div className="absolute inset-0 bg-gradient-to-b from-space/40 via-space/55 to-space" />
+        </div>
       </div>
       <div className="grid-bg absolute inset-0" aria-hidden />
       <motion.div
