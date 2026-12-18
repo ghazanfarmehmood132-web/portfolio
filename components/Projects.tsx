@@ -56,18 +56,23 @@ export default function Projects() {
           <TiltCard>
             <article className="glass overflow-hidden rounded-[2rem]">
               <div className="grid lg:grid-cols-2">
-                <div className="relative min-h-[280px] overflow-hidden sm:min-h-[360px]">
-                  <Image
-                    src={project.image}
-                    alt={project.imageAlt}
-                    fill
-                    sizes="(max-width: 1024px) 100vw, 50vw"
-                    className="object-cover object-top transition-transform duration-700 hover:scale-105"
-                  />
-                  <span className="absolute left-4 top-4 flex items-center gap-2 rounded-full border border-gold/50 bg-space/80 px-3 py-1.5 font-mono text-[11px] tracking-wider text-gold-soft backdrop-blur">
-                    <ShoppingCart className="h-3.5 w-3.5" />
-                    {project.featured ? "FEATURED PROJECT" : "PROJECT"}
-                  </span>
+                <div className="relative flex items-center p-4 sm:p-6">
+                  <div
+                    className="relative w-full overflow-hidden rounded-3xl"
+                    style={{ aspectRatio: project.imageRatio }}
+                  >
+                    <Image
+                      src={project.image}
+                      alt={project.imageAlt}
+                      fill
+                      sizes="(max-width: 1024px) 100vw, 50vw"
+                      className="object-cover object-top transition-transform duration-700 hover:scale-105"
+                    />
+                    <span className="absolute bottom-4 left-4 flex items-center gap-2 rounded-full border border-gold/50 bg-space/80 px-3 py-1.5 font-mono text-[11px] tracking-wider text-gold-soft backdrop-blur">
+                      <ShoppingCart className="h-3.5 w-3.5" />
+                      {project.featured ? "FEATURED PROJECT" : "PROJECT"}
+                    </span>
+                  </div>
                 </div>
 
                 <div className="flex flex-col justify-center p-7 sm:p-10">
