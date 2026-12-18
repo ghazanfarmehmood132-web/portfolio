@@ -51,7 +51,19 @@ export default function Hero({ ready }: { ready: boolean }) {
       className="relative overflow-hidden pb-20 pt-32 sm:pt-36 lg:pb-28 lg:pt-40"
       aria-label="Introduction"
     >
-      {/* backdrop */}
+      {/* backdrop: user photo, dark and soft so text stays clear */}
+      <div aria-hidden className="absolute inset-0 overflow-hidden">
+        <Image
+          src="/hero-bg.jpg"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="scale-105 object-cover object-center opacity-30 blur-[2px]"
+        />
+        <div className="absolute inset-0 bg-navy/40" />
+        <div className="absolute inset-0 bg-gradient-to-b from-space/70 via-space/80 to-space" />
+      </div>
       <div className="grid-bg absolute inset-0" aria-hidden />
       <motion.div
         aria-hidden
