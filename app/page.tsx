@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
 import Loader from "@/components/Loader";
 import Navbar from "@/components/Navbar";
@@ -40,13 +41,29 @@ export default function Home() {
   }, []);
 
   return (
-    <div className="relative min-h-screen bg-space text-ice">
+    <div className="relative min-h-screen text-ice">
+      {/* Site-wide fixed background: the photo stays in place behind every
+          section while scrolling, instead of being clipped to the hero.
+          The dark overlay keeps text and cards readable over it. */}
+      <div aria-hidden className="pointer-events-none fixed inset-0 z-0">
+        <Image
+          src="/hero-bg.jpg"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-[center_20%] opacity-60"
+        />
+        <div className="absolute inset-0 bg-navy/25" />
+        <div className="absolute inset-0 bg-space/45" />
+      </div>
+
       <Loader onDone={() => setReady(true)} />
       <CustomCursor />
       <Navbar />
       <SocialOrbit />
 
-      <main>
+      <main className="relative z-10">
         <Hero ready={ready} />
         <Universe />
         <About />
@@ -58,7 +75,9 @@ export default function Home() {
         <Contact />
       </main>
 
-      <Footer />
+      <div className="relative z-10">
+        <Footer />
+      </div>
 
       <AnimatePresence>
         {egg ? (

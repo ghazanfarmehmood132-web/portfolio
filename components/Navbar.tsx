@@ -54,7 +54,7 @@ export default function Navbar() {
       <div className="mx-auto max-w-7xl px-3 sm:px-6">
         <nav
           className={`mt-3 flex items-center justify-between gap-3 rounded-2xl px-3 py-2 transition-all sm:px-4 ${
-            (scrolled || open) ? "glass shadow-2xl shadow-black/50" : "border border-transparent bg-transparent"
+            (scrolled || open) ? "glass bg-navy/85 shadow-2xl shadow-black/50 backdrop-blur-xl" : "border border-transparent bg-transparent"
           }`}
           aria-label="Main navigation"
         >
