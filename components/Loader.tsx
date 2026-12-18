@@ -53,7 +53,7 @@ export default function Loader({ onDone }: { onDone: () => void }) {
             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
             className="relative"
           >
-            <img src="/logo-gd-square.png" alt="Ghazanfar Dev logo" className="h-44 w-44 object-contain" />
+            <img src="/photo.jpg" alt="Ghazanfar Mehmood" className="h-44 w-44 rounded-3xl border-2 border-gold object-cover" />
           </motion.div>
                     <motion.p
             initial={{ opacity: 0 }}
