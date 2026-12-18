@@ -79,7 +79,7 @@ export const PROJECTS = [
     image: "/tasha-homepage.jpg",
     imageAlt: "TASHA Kitchen homepage screenshot",
     github: "https://github.com/ghazanfarmehmood132-web/TASHA-KITCHAN",
-    live: null as string | null, // no deployed TASHA demo link supplied — never invent one
+    live: "https://ghazanfarmehmood132-web.github.io/TASHA-KITCHAN/" as string | null,
     featured: true,
   },
   {
