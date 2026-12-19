@@ -76,7 +76,7 @@ export const PROJECTS = [
       "About, Contact & Feedback pages",
       "Mobile hamburger menu",
     ],
-    image: "/tasha-homepage.jpg",
+    image: "/kivoz-homepage.jpg",
     imageAlt: "KIVOZ homepage screenshot",
     imageRatio: "1400 / 840",
     github: "https://github.com/ghazanfarmehmood132-web/TASHA-KITCHAN",
