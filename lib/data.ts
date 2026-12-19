@@ -64,7 +64,7 @@ export const SKILLS: {
 export const PROJECTS = [
   {
     slug: "tasha-kitchen",
-    title: "TASHA Kitchen",
+    title: "KIVOZ",
     subtitle: "E-commerce Website — Kitchen Appliances",
     description:
       "A complete kitchen-appliances e-commerce website I designed and built myself — 200+ products with real Rs. pricing, a homepage slider, shop and category browsing, product detail pages, and login / register and feedback flows.",
@@ -77,10 +77,10 @@ export const PROJECTS = [
       "Mobile hamburger menu",
     ],
     image: "/tasha-homepage.jpg",
-    imageAlt: "TASHA Kitchen homepage screenshot",
+    imageAlt: "KIVOZ homepage screenshot",
     imageRatio: "1400 / 840",
     github: "https://github.com/ghazanfarmehmood132-web/TASHA-KITCHAN",
-    live: "https://tasha-kitchen.vercel.app/" as string | null,
+    live: "https://kivoz.vercel.app/" as string | null,
     featured: true,
   },
   {
@@ -132,7 +132,7 @@ export const JOURNEY = [
     text: "Learned relational database design — tables, relationships and queries that power real applications.",
   },
   {
-    title: "TASHA Kitchen — My First Real Project",
+    title: "KIVOZ — My First Real Project",
     text: "Designed and built a complete kitchen-appliances e-commerce website with 200+ products, entirely on my own.",
   },
   {
@@ -144,7 +144,7 @@ export const JOURNEY = [
 export const PLANETS = [
   { id: "about", label: "About Planet", color: "#d4af37", desc: "My story, passion & goals", angle: 0.3 },
   { id: "skills", label: "Skills Planet", color: "#3478f6", desc: "My technology stack", angle: 1.5 },
-  { id: "projects", label: "Projects Planet", color: "#e8c96a", desc: "TASHA Kitchen & more", angle: 2.6 },
+  { id: "projects", label: "Projects Planet", color: "#e8c96a", desc: "KIVOZ & more", angle: 2.6 },
   { id: "journey", label: "Journey Planet", color: "#6ea8ff", desc: "How I learned to build", angle: 3.9 },
   { id: "contact", label: "Contact Planet", color: "#d4af37", desc: "Let's build together", angle: 5.1 },
 ];
