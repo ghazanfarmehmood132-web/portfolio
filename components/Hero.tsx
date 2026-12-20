@@ -126,7 +126,7 @@ export default function Hero({ ready }: { ready: boolean }) {
 
           <motion.div variants={item} className="mt-10 flex flex-wrap gap-x-8 gap-y-3">
             {[
-              ["200+", "Products built in TASHA Kitchen"],
+              ["200+", "Products built in KIVOZ"],
               ["9", "Technologies in my stack"],
               ["∞", "Curiosity to keep learning"],
             ].map(([num, label]) => (

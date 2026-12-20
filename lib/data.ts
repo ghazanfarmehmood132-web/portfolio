@@ -63,7 +63,7 @@ export const SKILLS: {
 
 export const PROJECTS = [
   {
-    slug: "tasha-kitchen",
+    slug: "kivoz",
     title: "KIVOZ",
     subtitle: "E-commerce Website — Kitchen Appliances",
     description:

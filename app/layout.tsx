@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://ghazanfarmehmood.vercel.app"),
   title: "Ghazanfar Mehmood — Ghazanfar Dev | Junior Full-Stack Web Developer",
   description:
-    "Ghazanfar Mehmood — Fresher web developer from Karachi, Pakistan. I build modern, responsive websites with HTML, CSS, Bootstrap, PHP, Laravel, MySQL and WordPress. Explore my universe: TASHA Kitchen e-commerce, skills, journey and contact.",
+    "Ghazanfar Mehmood — Fresher web developer from Karachi, Pakistan. I build modern, responsive websites with HTML, CSS, Bootstrap, PHP, Laravel, MySQL and WordPress. Explore my universe: KIVOZ e-commerce, skills, journey and contact.",
   keywords: [
     "Ghazanfar Mehmood",
     "Ghazanfar Dev",

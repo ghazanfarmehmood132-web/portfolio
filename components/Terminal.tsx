@@ -58,7 +58,7 @@ function runCommand(raw: string): { lines: Line[]; action?: "github" | "resume" 
     case "projects":
       return {
         lines: [
-          { kind: "out", text: "TASHA Kitchen — kitchen-appliances e-commerce (HTML, CSS, Bootstrap)." },
+          { kind: "out", text: "KIVOZ — kitchen-appliances e-commerce (HTML, CSS, Bootstrap)." },
           { kind: "out", text: "200+ products, Home / Shop / Categories / product detail / About / Contact." },
           { kind: "out", text: "More projects are on the way — only real work lands here." },
         ],

@@ -59,7 +59,7 @@ export default function About() {
                 management eProject in pure PHP, Laravel and MySQL.
               </p>
               <p>
-                My first complete project is <strong className="text-gold-soft">TASHA Kitchen</strong> —
+                My first complete project is <strong className="text-gold-soft">KIVOZ</strong> —
                 a kitchen-appliances e-commerce website with 200+ products that I designed and built
                 entirely on my own. It taught me more than any tutorial: real pages, real products,
                 real problems to solve.

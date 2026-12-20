@@ -30,7 +30,7 @@ until the owner has seen and approved this new UI.**
   Skills, Projects, Journey, Contact). Click a planet to jump to its section.
   Lightweight 2D orbit fallback on mobile / reduced motion.
 - **About / Skills / Projects** — honest content only. The one real project is
-  **TASHA Kitchen** (e-commerce, HTML/CSS/Bootstrap, 200+ products) with a real
+  **KIVOZ** (e-commerce, HTML/CSS/Bootstrap, 200+ products) with a real
   screenshot. No invented clients, testimonials or links.
 - **Terminal** — working commands: `help, about, skills, projects, contact,
   github, resume, clear` (+ history with ↑/↓, Ctrl+L).
@@ -64,5 +64,5 @@ See the comment at the top of `components/Contact.tsx` for details.
 
 - `public/photo.jpg` — Ghazanfar's real photo (1254×1254), extracted from his
   published portfolio HTML. Used in the hero and Open Graph image.
-- `public/tasha-homepage.jpg` — real TASHA Kitchen homepage screenshot.
+- `public/kivoz-homepage.jpg` — real KIVOZ homepage screenshot.
 - `public/ghazanfar-mehmood-resume-v3.pdf` — CV v3, linked from Download Resume.
