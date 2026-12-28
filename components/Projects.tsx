@@ -67,7 +67,7 @@ export default function Projects() {
                     />
                     <span className="absolute bottom-3 left-3 flex items-center gap-1.5 rounded-full border border-gold/50 bg-space/80 px-2.5 py-1 font-mono text-[10px] tracking-wider text-gold-soft backdrop-blur">
                       <ShoppingCart className="h-3 w-3" />
-                      {project.featured ? "FEATURED PROJECT" : "PROJECT"}
+                      {"PROJECT"}
                     </span>
                   </div>
 
