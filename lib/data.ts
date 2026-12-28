@@ -104,6 +104,27 @@ export const PROJECTS = [
     live: "https://password-strength-checker-tan.vercel.app" as string | null,
     featured: false,
   },
+  {
+    slug: "qr-code-generator",
+    title: "QR Code Generator",
+    subtitle: "Frontend Tool — QR Code Maker",
+    description:
+      "A web app that makes a QR code from any text or link. User can change QR color and background color and download the QR code as a PNG image.",
+    tech: ["HTML5", "CSS3", "JavaScript", "Bootstrap 5"],
+    features: [
+      "QR code from any text or URL",
+      "Instant QR preview",
+      "QR color and background color change",
+      "Download QR code in PNG image",
+      "Clear / Reset button",
+    ],
+    image: "/qr-code-generator.jpg",
+    imageAlt: "QR Code Generator screenshot",
+    imageRatio: "1280 / 800",
+    github: "https://github.com/ghazanfarmehmood132-web/qr-code-generator",
+    live: "https://qr-code-generator-xi-rose.vercel.app/" as string | null,
+    featured: false,
+  },
 ];
 
 export const JOURNEY = [
